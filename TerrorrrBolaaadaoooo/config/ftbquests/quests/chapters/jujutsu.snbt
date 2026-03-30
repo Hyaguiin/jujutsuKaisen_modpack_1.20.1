@@ -1,0 +1,1930 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "jujutsu"
+	group: ""
+	icon: {
+		Count: 1
+		id: "jujutsu_kasien_addon:mahorage"
+		tag: { }
+	}
+	id: "2973E8F9056911A4"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			id: "5BBCDABA9FD9D290"
+			rewards: [
+				{
+					id: "5B3F810FD11A26B0"
+					item: {
+						Count: 1
+						id: "minecraft:iron_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "7EAC18185DD75373"
+					item: {
+						Count: 1
+						id: "artifacts:everlasting_beef"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "1BA8CAD91ACE72FC"
+				item: {
+					Count: 1
+					id: "jujutsucraft:cursed_technique_changer"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -1.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["5BBCDABA9FD9D290"]
+			id: "50335E3CF2A03BE0"
+			rewards: [
+				{
+					id: "01D142E34FF36672"
+					item: {
+						Count: 1
+						id: "jujutsucraft:slaughter_demon"
+						tag: {
+							CursePower: 2.0d
+							Damage: 0
+							Knockback: -0.25d
+							Reach: -0.25d
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 250
+					id: "3F1E07C3A57AB29B"
+					item: {
+						Count: 1
+						id: "minecraft:golden_carrot"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				id: "58C4E760878E5D0C"
+				title: "sourcerer"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["092E40F4C8E6B06C"]
+			id: "091C559CF0CE4048"
+			rewards: [{
+				id: "5812C1D3E34E3E27"
+				type: "xp"
+				xp: 10
+			}]
+			tasks: [{
+				entity: "jujutsucraft:jujutsu_sorcerer"
+				id: "2413A6050418BBF2"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["091C559CF0CE4048"]
+			id: "551F483C60DEE0A2"
+			rewards: [{
+				id: "49C911B7A84081EE"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				entity: "jujutsucraft:jujutsu_sorcerer"
+				id: "7D12CF5A5F09565C"
+				type: "kill"
+				value: 20L
+			}]
+			x: 3.5d
+			y: -5.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["551F483C60DEE0A2"]
+			id: "5DB54B63AF52574A"
+			rewards: [
+				{
+					id: "5C02F995E9051B5B"
+					item: {
+						Count: 1
+						id: "minecraft:netherite_block"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "58527AC402A13DEC"
+					type: "xp"
+					xp: 100
+				}
+			]
+			tasks: [{
+				entity: "jujutsucraft:jujutsu_sorcerer"
+				id: "1B61A240B7F9B9A6"
+				type: "kill"
+				value: 100L
+			}]
+			x: 6.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["5BBCDABA9FD9D290"]
+			id: "092E40F4C8E6B06C"
+			rewards: [{
+				count: 250
+				id: "69DC26F617BA5F79"
+				item: {
+					Count: 1
+					id: "minecraft:golden_carrot"
+					tag: { }
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "24707007B6BA9140"
+				title: "curse"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: -5.0d
+		}
+		{
+			dependencies: ["092E40F4C8E6B06C"]
+			id: "6147BF6E9BB6D8FF"
+			rewards: [{
+				id: "0CF7865AD73ED5F1"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "jujutsucraft:itadori_yuji"
+				id: "3D125B4A486D0E1A"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Kill the Protagonist"
+			x: 0.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["6147BF6E9BB6D8FF"]
+			id: "163B63CDA929E2BF"
+			rewards: [{
+				id: "7257A62DD66F7F48"
+				item: {
+					Count: 1
+					id: "jujutsucraft:itadori_arm"
+					tag: {
+						CursePower: 5.0d
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				entity: "jujutsucraft:itadori_yuji_shibuya"
+				id: "5DB53602D0EA8391"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Kill the Protagonist V2"
+			x: 2.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["163B63CDA929E2BF"]
+			id: "12D63CF6A364AE48"
+			rewards: [{
+				id: "552C2A960277DC9E"
+				item: {
+					Count: 1
+					id: "jujutsucraft:sukuna_finger"
+					tag: {
+						CursePower: 5.0d
+					}
+				}
+				type: "item"
+			}]
+			tasks: [{
+				entity: "jujutsucraft:itadori_yuji_shinjuku"
+				id: "37E7B56698B87FFC"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Kill the Protagonist V3"
+			x: 4.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["092E40F4C8E6B06C"]
+			id: "6F93027949AD9C4C"
+			rewards: [{
+				id: "44467C47415174B1"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "jujutsucraft:todo_aoi"
+				id: "17FA5C0839B3E1D0"
+				type: "kill"
+				value: 1L
+			}]
+			title: "No more booggie"
+			x: 1.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["092E40F4C8E6B06C"]
+			id: "7E1745174C044007"
+			rewards: [
+				{
+					id: "4084BB7BE51862C3"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "42D13C903FE2B645"
+					item: {
+						Count: 1
+						id: "jujutsucraft:uniform_itadori_chestplate"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "70396CF19A03B35D"
+					item: {
+						Count: 1
+						id: "jujutsucraft:uniform_itadori_leggings"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			tasks: [
+				{
+					entity: "jujutsucraft:todo_aoi"
+					id: "3CE3FBFA3DD5CE71"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:itadori_yuji"
+					id: "324AD50A47ACE936"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "BESTO FRENDO"
+			x: -0.5d
+			y: -7.5d
+		}
+		{
+			dependencies: ["092E40F4C8E6B06C"]
+			id: "17DC347410A29866"
+			rewards: [{
+				id: "0207D734FA01496B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "jujutsucraft:fushiguro_megumi"
+				id: "1ECD688A3655CAFF"
+				type: "kill"
+				value: 1L
+			}]
+			title: "No Mahoraga?!"
+			x: 0.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["17DC347410A29866"]
+			id: "7CC0E4457760976A"
+			rewards: [
+				{
+					id: "791DB20013096DC5"
+					item: {
+						Count: 1
+						id: "jujutsucraft:hair_fushiguro_megumi_helmet"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "3741549837944FFB"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [{
+				entity: "jujutsucraft:fushiguro_megumi_shibuya"
+				id: "75C2C16620D5FCB8"
+				type: "kill"
+				value: 1L
+			}]
+			title: "YES MAHORAGAAAAA!!!"
+			x: 2.5d
+			y: -8.5d
+		}
+		{
+			dependencies: ["092E40F4C8E6B06C"]
+			id: "35920D20B413FF5A"
+			rewards: [
+				{
+					id: "644F4377D723AA39"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "640538AE8F231369"
+					item: {
+						Count: 1
+						id: "jujutsucraft:hammer"
+						tag: {
+							CursePower: 2.0d
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "jujutsucraft:nobara_kugisaki"
+				id: "77F7589037B7A4FE"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Dont worry mahito i got it"
+			x: 3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"35920D20B413FF5A"
+				"6147BF6E9BB6D8FF"
+				"17DC347410A29866"
+			]
+			id: "5D141B05B1A12AE8"
+			rewards: [{
+				id: "348564F555F37C6D"
+				item: {
+					Count: 1
+					id: "jujutsucraft:cursed_technique_changer"
+					tag: { }
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					entity: "jujutsucraft:itadori_yuji"
+					id: "21B124FD950C324D"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:fushiguro_megumi"
+					id: "398B09AB8CB8AB1A"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:nobara_kugisaki"
+					id: "675D1AD3DFA144D4"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Now im the protagonist"
+			x: 7.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["2A70BD153A0E4A66"]
+			id: "16C1B96E843B0656"
+			rewards: [{
+				id: "52D819916564FD7D"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "jujutsucraft:inumaki_toge"
+				id: "724115AD9D303EA7"
+				type: "kill"
+				value: 1L
+			}]
+			title: "SHUT UP!"
+			x: -1.0d
+			y: -12.5d
+		}
+		{
+			dependencies: ["092E40F4C8E6B06C"]
+			id: "2A70BD153A0E4A66"
+			rewards: [{
+				count: 250
+				id: "676D690BD6570558"
+				item: {
+					Count: 1
+					id: "minecraft:golden_carrot"
+					tag: { }
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "192A238643961A41"
+				title: "Second class"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["2A70BD153A0E4A66"]
+			id: "44220998CCA75024"
+			rewards: [{
+				id: "7AEC0EED87494FEC"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "jujutsucraft:zenin_maki"
+				id: "5A8670026BFF6D59"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Half Curse Energy"
+			x: 0.0d
+			y: -12.0d
+		}
+		{
+			dependencies: ["44220998CCA75024"]
+			id: "34221E881DBF392D"
+			rewards: [{
+				id: "1D02614734A42CB0"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "jujutsucraft:zenin_maki_culling_game"
+				id: "24CACEEBC87ACF48"
+				type: "kill"
+				value: 1L
+			}]
+			title: "No curse energy"
+			x: 1.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["2A70BD153A0E4A66"]
+			id: "0800ABA7700BA2C4"
+			rewards: [{
+				id: "33E739078283A15B"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "jujutsucraft:mechamaru"
+				id: "06AFB76852D39566"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Evangelion"
+			x: 0.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["2A70BD153A0E4A66"]
+			id: "10EE722AAB7E8899"
+			rewards: [{
+				id: "621C7CF6CE6C0C27"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "jujutsucraft:panda_normal"
+				id: "57F4D2609228CC8C"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Return to zoo"
+			x: 1.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["2A70BD153A0E4A66"]
+			id: "00AC141A5576D5E3"
+			rewards: [
+				{
+					id: "50B9B15E42A981BF"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4D2D3F9A9F98EE5F"
+					item: {
+						Count: 1
+						id: "jujutsucraft:split_soul_katana"
+						tag: {
+							CursePower: 10.0d
+							Damage: 0
+							Reach: 0.25d
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "jujutsucraft:miwa_kasumi"
+				id: "68D1AB7FC1CE3D6E"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Fangirl of gojo"
+			x: 0.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["2A70BD153A0E4A66"]
+			id: "6444F91E8A69377D"
+			rewards: [{
+				id: "7B95AE1CE121B074"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "jujutsucraft:nishimiya_momo"
+				id: "208D4E7F844037D5"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Witch"
+			x: 1.5d
+			y: -10.0d
+		}
+		{
+			dependencies: ["092E40F4C8E6B06C"]
+			id: "359DEEE379C3345F"
+			rewards: [{
+				id: "56E3480DA334CC16"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				id: "20E5B18FF53255FA"
+				title: "Special Class"
+				type: "checkmark"
+			}]
+			x: 2.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["2A70BD153A0E4A66"]
+			id: "26DD8B472D0981AA"
+			rewards: [{
+				id: "5E45B2CD8E81B692"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "jujutsucraft:kamo_noritoshi"
+				id: "0690DF3C780C2EA2"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Archer"
+			x: 0.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["359DEEE379C3345F"]
+			id: "2BD868554E88151F"
+			rewards: [{
+				id: "1A510559DFC8A8E9"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "jujutsucraft:okkotsu_yuta"
+				id: "02DB8154595F3BCD"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Necrofilia"
+			x: 4.5d
+			y: -9.5d
+		}
+		{
+			dependencies: ["2BD868554E88151F"]
+			id: "5C2F847A4922EB09"
+			rewards: [{
+				id: "63DF8AF146E03892"
+				item: {
+					Count: 1
+					id: "jujutsucraft:sukuna_finger"
+					tag: {
+						CursePower: 5.0d
+					}
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					entity: "jujutsucraft:okkotsu_yuta_culling_game"
+					id: "27745B0E340259D5"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:rika"
+					id: "2666C59B55464FB7"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Necrofilia but Shinigami"
+			x: 6.0d
+			y: -9.5d
+		}
+		{
+			dependencies: ["359DEEE379C3345F"]
+			id: "59F5DCFCFEC35952"
+			rewards: [
+				{
+					id: "3F9FC7E3C3300F02"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "52AE0A36D97C7106"
+					item: {
+						Count: 1
+						id: "sophisticatedbackpacks:diamond_backpack"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "jujutsucraft:hakari_kinji"
+				id: "6EAD4747D0F87C42"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Gambler"
+			x: 3.5d
+			y: -10.5d
+		}
+		{
+			dependencies: ["359DEEE379C3345F"]
+			id: "58E521B17F463D74"
+			rewards: [
+				{
+					id: "429D347C4F4A7150"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 3
+					id: "2D4BB9FB12C00F2C"
+					item: {
+						Count: 1
+						id: "minecraft:wither_skeleton_skull"
+						tag: {
+							CursePower: 1.0d
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "jujutsucraft:geto_suguru"
+				id: "47713E0C9660F6FB"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Racist"
+			x: 5.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["359DEEE379C3345F"]
+			id: "2E63509F3506F19B"
+			rewards: [
+				{
+					id: "21589FFE57728E7C"
+					type: "xp"
+					xp: 10000
+				}
+				{
+					count: 2
+					id: "1874F63B576047C9"
+					item: {
+						Count: 1
+						id: "jujutsucraft:sukuna_finger"
+						tag: {
+							CursePower: 5.0d
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "jujutsucraft:gojo_satoru_school_days"
+				id: "25E79F3A781A4085"
+				type: "kill"
+				value: 1L
+			}]
+			title: "The Strongest"
+			x: 6.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["2E63509F3506F19B"]
+			id: "11B075227A9D0BAA"
+			rewards: [{
+				id: "2F379ABA79CD81E9"
+				item: {
+					Count: 1
+					id: "jujutsucraft:item_master_six_eyes"
+					tag: { }
+				}
+				type: "item"
+			}]
+			tasks: [{
+				entity: "jujutsucraft:gojo_satoru"
+				id: "7762C08DA2060910"
+				type: "kill"
+				value: 1L
+			}]
+			title: "He is inevitable"
+			x: 8.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["359DEEE379C3345F"]
+			id: "07A163563246DAF6"
+			rewards: [{
+				id: "557CB09BAA9F3F82"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "jujutsucraft:yaga_masamichi"
+				id: "5E49C4234FAA9FEA"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Doll maniac"
+			x: 2.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["359DEEE379C3345F"]
+			id: "44DE79B3B69A35C9"
+			rewards: [
+				{
+					id: "70B38BD7C29658AB"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3C810ECDB63F7CC2"
+					item: {
+						Count: 1
+						id: "sophisticatedbackpacks:netherite_backpack"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "jujutsucraft:okkotsu_yuta"
+				id: "3EC0DB4DF8E0CA7F"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Virtual Insanity"
+			x: 3.5d
+			y: -12.0d
+		}
+		{
+			dependencies: ["359DEEE379C3345F"]
+			id: "0988628479ACF4E9"
+			rewards: [{
+				id: "29C443C9912101EC"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [{
+				entity: "jujutsucraft:mei_mei"
+				id: "2DFA393736D3D36F"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Milk"
+			x: 5.5d
+			y: -11.5d
+		}
+		{
+			dependencies: ["359DEEE379C3345F"]
+			id: "5779EAC7E87C0B44"
+			rewards: [
+				{
+					id: "3E1D182B8F9A8D8C"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "41707274597C5E2B"
+					item: {
+						Count: 1
+						id: "jujutsucraft:weapon_nanami"
+						tag: {
+							CursePower: 5.0d
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "jujutsucraft:nanami_kento"
+				id: "47B544575782B066"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Its Time To Extra hour"
+			x: 4.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["359DEEE379C3345F"]
+			id: "1C5F0FE9FC1E0C86"
+			rewards: [
+				{
+					id: "16453BF89186147D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					count: 2
+					id: "04C291EAEFDC8572"
+					item: {
+						Count: 1
+						id: "minecraft:diamond_block"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "jujutsucraft:kusakabe_yatsuya"
+				id: "7303145046F64EBF"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Swordman"
+			x: 5.0d
+			y: -12.5d
+		}
+		{
+			can_repeat: true
+			dependencies: ["50335E3CF2A03BE0"]
+			id: "7A561C469FB22F7B"
+			rewards: [{
+				id: "3F83F5C1A66AE5F1"
+				type: "xp"
+				xp: 100
+			}]
+			tasks: [
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_39"
+					id: "24177EC9FC3E1B67"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_38"
+					id: "047FD7A564C65A58"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_37"
+					id: "6C045F901B2396B9"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_36"
+					id: "39762B95A29EDD7B"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_35"
+					id: "49AA4134087F6ACE"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_34"
+					id: "756BE4035616178F"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_34"
+					id: "00266F87B07782D3"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_33"
+					id: "55AE1620C65544D9"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_32"
+					id: "73A590422942EE80"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_319"
+					id: "0700F850EFF73CBC"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_318"
+					id: "2808B32185221968"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_317"
+					id: "77093A4D567FFDEE"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_316"
+					id: "12F73FA5912D5C6F"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_315"
+					id: "1FCB435477E94EE8"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_314"
+					id: "184816D76FF050B9"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_313"
+					id: "026A98E8A583CCD5"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_312"
+					id: "2AE90138169747D4"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_311"
+					id: "20D0DB93F081B635"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_310"
+					id: "33912C765B39B86C"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_31"
+					id: "49CB746A0A3C926C"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Exorcise Grade 3"
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			can_repeat: true
+			dependencies: ["7A561C469FB22F7B"]
+			id: "3F9AC272ECB59EF5"
+			rewards: [{
+				id: "1EDC0E3B43409196"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_29"
+					id: "767DF7D6D8058A46"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_29"
+					id: "1735E0747E48AC84"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_27"
+					id: "781F7B4E1956550A"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_26"
+					id: "120D7B6ABD88D7A1"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_25"
+					id: "5CC510390D00F556"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_24"
+					id: "18BDD4289492DFB5"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_23"
+					id: "3917630DBD003E7C"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_212"
+					id: "2BDEC0592A372DBC"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_211"
+					id: "3A5949B3F1E0DDDE"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_210"
+					id: "1AE437BFB1311239"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_21"
+					id: "6DF4D504E44702F6"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Exorcise Grade 2"
+			x: 1.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3F9AC272ECB59EF5"]
+			id: "2C4EF91AA7AC8157"
+			rewards: [
+				{
+					id: "3E6C1B2BDDBF3CF3"
+					item: {
+						Count: 1
+						id: "artifacts:bunny_hoppers"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "555FB3077957CF88"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_12"
+					id: "5758D733C6823CBD"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_14"
+					id: "05029CC7BD12D66D"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_15"
+					id: "6E454C3DA7C3AC82"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_16"
+					id: "41A657202694115B"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_18"
+					id: "1E5E693BC8753B1F"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:cursed_spirit_grade_19"
+					id: "3CECF6A25D1ACEF4"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Exorcice Grade 1"
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["50335E3CF2A03BE0"]
+			id: "673C488D096E5847"
+			rewards: [{
+				id: "620D4A646F3C5835"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				entity: "jujutsucraft:cursed_spirit_grade_06"
+				id: "167C1BB0DD055178"
+				type: "kill"
+				value: 1L
+			}]
+			x: 0.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["50335E3CF2A03BE0"]
+			id: "5FE4BA3060068DAD"
+			rewards: [
+				{
+					id: "25FBFB103B08161E"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "6F061459AD4888D1"
+					item: {
+						Count: 1
+						id: "waystones:waystone"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "jujutsucraft:cursed_spirit_grade_05"
+				id: "26B23CB405811196"
+				type: "kill"
+				value: 1L
+			}]
+			x: 1.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["50335E3CF2A03BE0"]
+			id: "396DE3D3B7E028A4"
+			rewards: [{
+				id: "4DAE47A8B3139068"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				entity: "jujutsucraft:cursed_spirit_grade_04"
+				id: "6B80D96A42BFA77B"
+				type: "kill"
+				value: 1L
+			}]
+			x: 2.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["50335E3CF2A03BE0"]
+			id: "610D3EF7ED6CA06D"
+			rewards: [{
+				id: "67E2C1EB21747C6A"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				entity: "jujutsucraft:cursed_spirit_grade_09"
+				id: "02966FB1AAACD9B1"
+				type: "kill"
+				value: 1L
+			}]
+			x: 3.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["50335E3CF2A03BE0"]
+			id: "52FEFB8D1D273B5E"
+			rewards: [{
+				id: "0B5600191E5D91C5"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				entity: "jujutsucraft:cursed_spirit_grade_08"
+				id: "577F5C06BA00A27B"
+				type: "kill"
+				value: 1L
+			}]
+			x: 4.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["50335E3CF2A03BE0"]
+			id: "7565C249EA863AF7"
+			rewards: [{
+				id: "591CB25AFE200632"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				entity: "jujutsucraft:cursed_spirit_grade_06"
+				id: "0D94DC469C510AED"
+				type: "kill"
+				value: 1L
+			}]
+			x: 5.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["50335E3CF2A03BE0"]
+			id: "0987D48C6052AA44"
+			rewards: [{
+				id: "5203A24542438738"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				entity: "jujutsucraft:cursed_spirit_grade_07"
+				id: "76F24924C7D38D35"
+				type: "kill"
+				value: 1L
+			}]
+			x: 6.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["50335E3CF2A03BE0"]
+			id: "56950F83468B51DE"
+			rewards: [{
+				id: "3BED6EBD2FE8B00D"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				entity: "jujutsucraft:cursed_spirit_grade_03"
+				id: "3FCB2EFB09B39554"
+				type: "kill"
+				value: 1L
+			}]
+			x: 7.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["50335E3CF2A03BE0"]
+			id: "668008774BD88253"
+			rewards: [{
+				id: "023D3432CEF15C4B"
+				type: "xp_levels"
+				xp_levels: 20
+			}]
+			tasks: [{
+				entity: "jujutsucraft:cursed_spirit_grade_02"
+				id: "2B6004A46516D516"
+				type: "kill"
+				value: 1L
+			}]
+			x: 8.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["50335E3CF2A03BE0"]
+			id: "2220FA85D1788647"
+			rewards: [
+				{
+					id: "057DB288DEFAAA9C"
+					type: "xp_levels"
+					xp_levels: 20
+				}
+				{
+					id: "11827FFE876119CB"
+					item: {
+						Count: 1
+						id: "jujutsucraft:sukuna_finger"
+						tag: {
+							CursePower: 5.0d
+						}
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "jujutsucraft:cursed_spirit_grade_01"
+				id: "5466608ED7D6E6E9"
+				type: "kill"
+				value: 1L
+			}]
+			x: 9.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["50335E3CF2A03BE0"]
+			id: "746CBA65C1AFDBD2"
+			rewards: [{
+				count: 250
+				id: "36876125B377B855"
+				item: {
+					Count: 1
+					id: "minecraft:golden_carrot"
+					tag: { }
+				}
+				type: "item"
+			}]
+			tasks: [{
+				id: "321B0A841375A275"
+				title: "Next Level"
+				type: "checkmark"
+			}]
+			x: -1.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["746CBA65C1AFDBD2"]
+			id: "050888A7E4785741"
+			rewards: [
+				{
+					id: "72F5531C91136CB3"
+					item: {
+						Count: 1
+						id: "jujutsucraft:clothes_geto_helmet"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "0C3414B8A49E5748"
+					item: {
+						Count: 1
+						id: "jujutsucraft:clothes_geto_chestplate"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "7BBFF26D92279A66"
+					item: {
+						Count: 1
+						id: "jujutsucraft:clothes_geto_leggings"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "0F1354DCBF529D87"
+					item: {
+						Count: 1
+						id: "jujutsucraft:clothes_geto_boots"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "jujutsucraft:geto_suguru_curse_user"
+				id: "637C3A532C984FDF"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Ultra Racist"
+			x: 0.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["050888A7E4785741"]
+			id: "1EF1E54E4ED9D71F"
+			rewards: [{
+				id: "508EFA72C2A08548"
+				type: "xp_levels"
+				xp_levels: 30
+			}]
+			tasks: [{
+				entity: "jujutsucraft:kenjaku"
+				id: "29B37EE9DE4CC557"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Impostor"
+			x: 1.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["746CBA65C1AFDBD2"]
+			id: "2F1BA4F57C974BA4"
+			rewards: [{
+				id: "2FC1C6A0CE63CA27"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [
+				{
+					entity: "jujutsucraft:mimiko"
+					id: "51DFAC5A25F26323"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:nanako"
+					id: "386682BC3949AB3B"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:negi_toshihisa"
+					id: "47CD24870B9B3749"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:larue"
+					id: "01211811F4B91F65"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "Geto Followers"
+			x: 2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["746CBA65C1AFDBD2"]
+			id: "4A28957A5638FA71"
+			rewards: [{
+				id: "450B4ADAFA8F767C"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				entity: "jujutsucraft:miguel"
+				id: "04BB56553979B9DD"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Im not gonna make any joke"
+			x: 3.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4A28957A5638FA71"]
+			id: "2176B8C0FD310366"
+			rewards: [{
+				id: "211610754ED86FF8"
+				type: "xp_levels"
+				xp_levels: 10
+			}]
+			tasks: [{
+				entity: "jujutsucraft:miguel_dancer"
+				id: "4BA0E064D5828F80"
+				type: "kill"
+				value: 1L
+			}]
+			title: "same"
+			x: 4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["746CBA65C1AFDBD2"]
+			id: "53E212AF2FC0FEA1"
+			rewards: [
+				{
+					id: "1B08430B3C1C374F"
+					item: {
+						Count: 1
+						id: "sophisticatedbackpacks:netherite_backpack"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "1843470A973BD872"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [{
+				entity: "jujutsucraft:hanami"
+				id: "7C3ACFC3598C735E"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Vegentarian"
+			x: 3.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["746CBA65C1AFDBD2"]
+			id: "496C5FA1D72A2C35"
+			rewards: [
+				{
+					count: 16
+					id: "238044FB70659230"
+					item: {
+						Count: 1
+						id: "minecraft:diamond"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "7D785C634D6DBAE2"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [{
+				entity: "jujutsucraft:dagon_2"
+				id: "397649E1C314C761"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Ocean Man"
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["746CBA65C1AFDBD2"]
+			id: "3E6B93D79A8C890D"
+			rewards: [
+				{
+					id: "6450E348F40E5134"
+					item: {
+						Count: 1
+						id: "minecraft:nether_star"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "36443F8DB9DC5879"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [{
+				entity: "jujutsucraft:jogo"
+				id: "699B20D60A672970"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Vulcano"
+			x: 3.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["746CBA65C1AFDBD2"]
+			id: "24EB16C2842A4FAA"
+			rewards: [
+				{
+					id: "2C962006E0551ED1"
+					item: {
+						Count: 1
+						id: "soulsweapons:lord_soul_dark"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "32C961DE05CF19E6"
+					type: "xp_levels"
+					xp_levels: 10
+				}
+			]
+			tasks: [{
+				entity: "jujutsucraft:mahito"
+				id: "43E490626EDAE89C"
+				type: "kill"
+				value: 1L
+			}]
+			title: "NOOOOO Nanami NOOOOOO"
+			x: 3.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["746CBA65C1AFDBD2"]
+			id: "2F4C8B4EDDA849BA"
+			rewards: [
+				{
+					id: "67A9F9DEEB784A65"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+				{
+					id: "73722DFC0DA45BA8"
+					item: {
+						Count: 1
+						id: "jujutsucraft:item_master_six_eyes"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			tasks: [{
+				entity: "jujutsucraft:uraume"
+				id: "16F704BE77151223"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Sukuna only Friend"
+			x: -1.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"3E6B93D79A8C890D"
+				"24EB16C2842A4FAA"
+				"496C5FA1D72A2C35"
+				"53E212AF2FC0FEA1"
+			]
+			id: "6BADFAFAA980B1A2"
+			rewards: [{
+				id: "243F6D493CCBA727"
+				item: {
+					Count: 1
+					id: "jujutsucraft:cursed_technique_changer"
+					tag: { }
+				}
+				type: "item"
+			}]
+			tasks: [
+				{
+					entity: "jujutsucraft:hanami"
+					id: "11021251890ACEDA"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:jogo"
+					id: "7F2CEEDA68425D3D"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:mahito"
+					id: "2E5F5F79BA4D8E77"
+					type: "kill"
+					value: 1L
+				}
+				{
+					entity: "jujutsucraft:dagon_2"
+					id: "135C5767A2217072"
+					type: "kill"
+					value: 1L
+				}
+			]
+			title: "The Cursed Gang"
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["2F4C8B4EDDA849BA"]
+			id: "26C4B45442706342"
+			rewards: [
+				{
+					id: "2F7B8925525D78F7"
+					item: {
+						Count: 1
+						id: "jujutsucraft:sukuna_finger"
+						tag: {
+							CursePower: 5.0d
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "083DB83B93395D99"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+			]
+			tasks: [{
+				entity: "jujutsucraft:sukuna"
+				id: "5A4D8914B69AD9C1"
+				type: "kill"
+				value: 1L
+			}]
+			title: "sukuna in Yuji"
+			x: -1.0d
+			y: 6.0d
+		}
+		{
+			dependencies: ["26C4B45442706342"]
+			id: "0946158E6747B052"
+			rewards: [
+				{
+					count: 5
+					id: "2D608A32AB3E7767"
+					item: {
+						Count: 1
+						id: "jujutsucraft:sukuna_finger"
+						tag: {
+							CursePower: 5.0d
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "68B76156915DCECC"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+			]
+			tasks: [{
+				entity: "jujutsucraft:sukuna_fushiguro"
+				id: "5DA0720BCF0EFD5E"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Sukuna in Megumi"
+			x: -1.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0946158E6747B052"]
+			id: "01DCF10457B8B0DA"
+			rewards: [
+				{
+					id: "27420E57F439FF1F"
+					item: {
+						Count: 1
+						id: "jujutsucraft:hiten"
+						tag: {
+							CursePower: 10.0d
+							Damage: 0
+							Reach: 0.25d
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "57568867789CF39A"
+					item: {
+						Count: 1
+						id: "jujutsucraft:sukuna_body_chestplate"
+						tag: {
+							CursePower: 1.0d
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "478CE3F1623CEF51"
+					item: {
+						Count: 1
+						id: "jujutsucraft:supreme_martial_solution"
+						tag: {
+							CursePower: 10.0d
+							Damage: 0
+							Knockback: -0.25d
+							Reach: -0.25d
+						}
+					}
+					type: "item"
+				}
+				{
+					count: 10
+					id: "03B5602E0DF6E8DA"
+					item: {
+						Count: 1
+						id: "jujutsucraft:sukuna_finger"
+						tag: {
+							CursePower: 5.0d
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "08A409AB72B7118F"
+					type: "xp_levels"
+					xp_levels: 100
+				}
+			]
+			tasks: [{
+				entity: "jujutsucraft:sukuna_perfect"
+				id: "4C63829D025479D7"
+				type: "kill"
+				value: 1L
+			}]
+			title: "The King Of Curses"
+			x: -1.0d
+			y: 9.0d
+		}
+		{
+			dependencies: ["5BBCDABA9FD9D290"]
+			id: "3CFB8F0451F3B70F"
+			rewards: [
+				{
+					id: "04A62E4C79D42FDF"
+					item: {
+						Count: 1
+						id: "jujutsucraft:cursed_technique_changer"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "3D671C4D25CF0955"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+			]
+			tasks: [{
+				entity: "jujutsucraft:fushiguro_toji_bug"
+				id: "3CCBE5C7496049BA"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Magumis father"
+			x: 1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5BBCDABA9FD9D290"]
+			id: "3284D3BA2F2B5724"
+			rewards: [
+				{
+					id: "371428DA5AAC1D6A"
+					item: {
+						Count: 1
+						id: "jujutsucraft:cursed_technique_changer"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					id: "4A629FC95B6C5CD9"
+					type: "xp_levels"
+					xp_levels: 50
+				}
+			]
+			tasks: [{
+				entity: "jujutsucraft:eight_handled_swrod_divergent_sila_divine_general_mahoraga"
+				id: "252D7CFD3CB55E62"
+				type: "kill"
+				value: 1L
+			}]
+			title: "Magumi`s Real father"
+			x: 1.5d
+			y: -1.5d
+		}
+	]
+	title: "jujutsu Kaisen"
+}

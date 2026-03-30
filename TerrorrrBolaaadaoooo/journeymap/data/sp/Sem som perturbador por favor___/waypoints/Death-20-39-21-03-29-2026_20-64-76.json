@@ -1,0 +1,22 @@
+{
+  "id": "Death-20-39-21-03-29-2026_20-64-76",
+  "name": "Death 20:39:21 03-29-2026",
+  "icon": "journeymap:ui/img/waypoint-death-icon.png",
+  "colorizedIcon": "fake:color--2694937-waypoint-death-icon.png",
+  "x": 20,
+  "y": 64,
+  "z": -76,
+  "r": 214,
+  "g": 224,
+  "b": 231,
+  "enable": true,
+  "type": "Death",
+  "origin": "journeymap",
+  "dimensions": [
+    "minecraft:overworld"
+  ],
+  "persistent": true,
+  "showDeviation": false,
+  "iconColor": -1,
+  "customIconColor": false
+}

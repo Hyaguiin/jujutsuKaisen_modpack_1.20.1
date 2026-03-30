@@ -1,0 +1,16 @@
+
+[Timers]
+	"Minimum Chase Time" = 560.0
+	"Maximum Chase Time" = 1260.0
+
+[Sounds]
+	"Knock Sound Chance Per Tick" = 24000.0
+	"Minimum Knock Cooldown" = 38000.0
+	"Maximum Knock Coolown" = 44000.0
+
+[Behaviours]
+	#Chance for Watcher variant to attack when looked at
+	"Attack Chance When Looked At" = 12.0
+	#Chance for Stalker variant to attack when close
+	"Chance To Attack When Near" = 16.0
+
