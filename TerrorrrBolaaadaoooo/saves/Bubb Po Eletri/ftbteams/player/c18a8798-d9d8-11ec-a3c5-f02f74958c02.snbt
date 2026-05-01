@@ -1,0 +1,17 @@
+{
+	id: "c18a8798-d9d8-11ec-a3c5-f02f74958c02"
+	type: "player"
+	player_name: "KBXDss6"
+	ranks: {
+		c18a8798-d9d8-11ec-a3c5-f02f74958c02: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "KBXDss6"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FF5970"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}

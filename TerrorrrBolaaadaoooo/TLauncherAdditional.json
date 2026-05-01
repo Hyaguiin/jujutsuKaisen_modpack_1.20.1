@@ -6659,74 +6659,6 @@
         },
         {
           "stateGameElement": "active",
-          "id": 1333332,
-          "name": "souls like universe weapon & armor & boss (epic fight & better combat)",
-          "author": "retriever_sunwoo",
-          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/souls-like-universe-weapons-armors",
-          "favorite": false,
-          "categories": [
-            {
-              "id": 55,
-              "name": "adventure_and_rpg",
-              "shortName": "roleplay",
-              "nesting": 0
-            },
-            {
-              "id": 4,
-              "name": "armor_weapons_tools",
-              "shortName": "military",
-              "nesting": 0
-            }
-          ],
-          "picture": 1208225,
-          "pictures": [
-            1208333,
-            1208334
-          ],
-          "lanName": "souls-like-universe-weapons-armors",
-          "version": {
-            "id": 7581668,
-            "name": "[FORGE]slu_9982.4.1.20.1",
-            "updateDate": 1770329441000,
-            "type": "release",
-            "gameVersionsDTO": [
-              {
-                "id": 46,
-                "name": "1.20.1"
-              }
-            ],
-            "metadata": {
-              "sha1": "ec4b47281d0330650458706625c024a080656232",
-              "size": 101487336,
-              "path": "mods/[FORGE]slu_9982.4.1.20.1.jar",
-              "url": "/mods/1333332/7581668/%5BFORGE%5Dslu_9982.4.1.20.1.jar"
-            },
-            "installed": 4740,
-            "available": false,
-            "minecraftVersionTypes": [
-              {
-                "id": 1,
-                "name": "forge"
-              }
-            ]
-          },
-          "downloadMonth": 0,
-          "userInstall": false,
-          "populateStatus": false,
-          "dependencies": [],
-          "lastGameVersion": {
-            "id": 63,
-            "name": "1.21.8"
-          },
-          "updated": 1769720400000,
-          "update": 1769720400000,
-          "downloadALL": 22395,
-          "available": true,
-          "parser": true,
-          "totalComments": 0
-        },
-        {
-          "stateGameElement": "active",
           "id": 557999,
           "name": "Brutal Bosses - Custom Bosses[ForgeFabric]",
           "author": "someaddon",
@@ -10777,78 +10709,6 @@
         },
         {
           "stateGameElement": "active",
-          "id": 405076,
-          "name": "Epic Fight",
-          "author": "maninthe_home",
-          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/epic-fight-mod",
-          "favorite": false,
-          "categories": [
-            {
-              "id": 55,
-              "name": "adventure_and_rpg",
-              "shortName": "roleplay",
-              "nesting": 0
-            },
-            {
-              "id": 4,
-              "name": "armor_weapons_tools",
-              "shortName": "military",
-              "nesting": 0
-            },
-            {
-              "id": 7,
-              "name": "library_api",
-              "shortName": "api",
-              "nesting": 0
-            }
-          ],
-          "picture": 844349,
-          "pictures": [],
-          "lanName": "epic-fight-mod1",
-          "version": {
-            "id": 7789099,
-            "name": "epic-fight-20.14.12-mc1.20.1-forge",
-            "updateDate": 1774091510000,
-            "type": "release",
-            "gameVersionsDTO": [
-              {
-                "id": 46,
-                "name": "1.20.1"
-              }
-            ],
-            "metadata": {
-              "sha1": "e0c7fad746095cbd80d9ae4d660febb78fba59c8",
-              "size": 8044631,
-              "path": "mods/epic-fight-20.14.12-mc1.20.1-forge.jar",
-              "url": "/mods/405076/7789099/epic-fight-20.14.12-mc1.20.1-forge.jar"
-            },
-            "installed": 103,
-            "available": false,
-            "minecraftVersionTypes": [
-              {
-                "id": 1,
-                "name": "forge"
-              }
-            ]
-          },
-          "downloadMonth": 5373,
-          "userInstall": false,
-          "populateStatus": false,
-          "dependencies": [],
-          "lastGameVersion": {
-            "id": 53,
-            "name": "1.21.1"
-          },
-          "updated": 1774040400000,
-          "update": 1774040400000,
-          "downloadALL": 6624060,
-          "available": true,
-          "parser": true,
-          "totalComments": 0,
-          "adult": false
-        },
-        {
-          "stateGameElement": "active",
           "id": 233019,
           "name": "AI Improvements",
           "author": "darkguardsman Kolatra dmodoomsirius BuiltBrokenModding",
@@ -13035,6 +12895,158 @@
           "available": true,
           "parser": true,
           "totalComments": 0
+        },
+        {
+          "stateGameElement": "active",
+          "id": 734339,
+          "name": "Ping Wheel",
+          "author": "lukenskyne",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/ping-wheel",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 22,
+              "name": "mc_miscellaneous",
+              "shortName": "mixed",
+              "nesting": 0
+            },
+            {
+              "id": 6,
+              "name": "map_information",
+              "shortName": "maps",
+              "nesting": 0
+            }
+          ],
+          "picture": 821387,
+          "pictures": [
+            385594,
+            384216
+          ],
+          "lanName": "ping-wheel",
+          "version": {
+            "id": 7409916,
+            "name": "Ping-Wheel-1.12.1-forge-1.20.1",
+            "updateDate": 1767390857000,
+            "gameVersionsDTO": [
+              {
+                "id": 46,
+                "name": "1.20.1"
+              },
+              {
+                "id": 45,
+                "name": "1.20"
+              }
+            ],
+            "metadata": {
+              "sha1": "54a5964c89ed073a2856d22799ceb174febd9329",
+              "size": 157314,
+              "path": "mods/Ping-Wheel-1.12.1-forge-1.20.1.jar",
+              "url": "/mods/734339/7409916/Ping-Wheel-1.12.1-forge-1.20.1.jar"
+            },
+            "installed": 3005,
+            "available": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 1,
+                "name": "forge"
+              }
+            ]
+          },
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [
+            {
+              "gameType": "mod",
+              "id": 2,
+              "name": "Fabric API",
+              "gameEntityId": 306612,
+              "dependencyType": "required"
+            }
+          ],
+          "lastGameVersion": {
+            "id": 69,
+            "name": "26.1.2"
+          },
+          "updated": 1775768400000,
+          "update": 1775768400000,
+          "downloadALL": 31001,
+          "available": true,
+          "parser": true,
+          "totalComments": 0,
+          "adult": false
+        },
+        {
+          "stateGameElement": "active",
+          "id": 661477,
+          "name": "Scary Mobs And Bosses",
+          "author": "ale96ln",
+          "linkProject": "https://www.curseforge.com/minecraft/mc-mods/scary-mobs-and-bosses",
+          "favorite": false,
+          "categories": [
+            {
+              "id": 27,
+              "name": "world_structures",
+              "shortName": "structures",
+              "nesting": 0
+            },
+            {
+              "id": 4,
+              "name": "armor_weapons_tools",
+              "shortName": "military",
+              "nesting": 0
+            },
+            {
+              "id": 13,
+              "name": "world_mobs",
+              "shortName": "mobs",
+              "nesting": 0
+            }
+          ],
+          "picture": 1138063,
+          "pictures": [],
+          "lanName": "scary-mobs-and-bosses",
+          "version": {
+            "id": 6623172,
+            "name": "scary_mobs_and_Bosses_mod_1.20.1-1.3.0",
+            "updateDate": 1749246550000,
+            "type": "release",
+            "gameVersionsDTO": [
+              {
+                "id": 46,
+                "name": "1.20.1"
+              }
+            ],
+            "metadata": {
+              "sha1": "5bf849d66002eace90b4935be0fda28d7de0011e",
+              "size": 11186306,
+              "path": "mods/scary_mobs_and_Bosses_mod_1.20.1-1.3.0.jar",
+              "url": "/mods/661477/6623172/scary_mobs_and_Bosses_mod_1.20.1-1.3.0.jar"
+            },
+            "installed": 13548,
+            "available": false,
+            "minecraftVersionTypes": [
+              {
+                "id": 1,
+                "name": "forge"
+              }
+            ]
+          },
+          "downloadMonth": 0,
+          "userInstall": false,
+          "populateStatus": false,
+          "dependencies": [],
+          "lastGameVersion": {
+            "id": 46,
+            "name": "1.20.1"
+          },
+          "updated": 1749157200000,
+          "update": 1749157200000,
+          "downloadALL": 93373,
+          "available": true,
+          "parser": true,
+          "totalComments": 0,
+          "adult": false
         }
       ],
       "resourcePacks": [

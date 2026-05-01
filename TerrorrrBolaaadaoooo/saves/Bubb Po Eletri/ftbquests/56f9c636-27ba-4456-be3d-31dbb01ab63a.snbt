@@ -1,0 +1,27 @@
+{
+	version: 1
+	uuid: "56f9c63627ba4456be3d31dbb01ab63a"
+	name: "Joot06#56f9c636"
+	lock: false
+	rewards_blocked: false
+	task_progress: {
+		1BA8CAD91ACE72FC: 1L
+	}
+	started: {
+		2973E8F9056911A4: 1777484098905L
+		0000000000000001: 1777484098905L
+		5BBCDABA9FD9D290: 1777484098905L
+		1BA8CAD91ACE72FC: 1777484098905L
+	}
+	completed: {
+		5BBCDABA9FD9D290: 1777484098905L
+		1BA8CAD91ACE72FC: 1777484098905L
+	}
+	repeatable: { }
+	completion_count: { }
+	claimed_rewards: {
+		"56f9c63627ba4456be3d31dbb01ab63a:5B3F810FD11A26B0": 1777565258450L
+		"56f9c63627ba4456be3d31dbb01ab63a:7EAC18185DD75373": 1777565258924L
+	}
+	player_data: { }
+}

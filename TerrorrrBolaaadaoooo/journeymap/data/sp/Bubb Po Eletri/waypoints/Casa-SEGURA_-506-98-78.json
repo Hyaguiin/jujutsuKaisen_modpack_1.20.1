@@ -1,0 +1,24 @@
+{
+  "id": "Casa-SEGURA_-506-98-78",
+  "name": "Casa SEGURA",
+  "groupName": ":Waystones",
+  "displayId": "90ac1be2-3713-4d84-ba99-7c3be0793030",
+  "icon": "journeymap:ui/img/waypoint-icon.png",
+  "colorizedIcon": "fake:color--1-waypoint-icon.png",
+  "x": -506,
+  "y": 98,
+  "z": 78,
+  "r": 255,
+  "g": 255,
+  "b": 255,
+  "enable": true,
+  "type": "Normal",
+  "origin": "waystones",
+  "dimensions": [
+    "minecraft:overworld"
+  ],
+  "persistent": true,
+  "showDeviation": false,
+  "iconColor": -1,
+  "customIconColor": false
+}

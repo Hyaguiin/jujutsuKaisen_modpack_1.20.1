@@ -1,0 +1,23 @@
+{
+  "id": "casa_-368-72-120",
+  "name": "casa",
+  "groupName": "Waypoints",
+  "icon": "journeymap:ui/img/waypoint-icon.png",
+  "colorizedIcon": "fake:color--3896589-waypoint-icon.png",
+  "x": -368,
+  "y": 72,
+  "z": -120,
+  "r": 196,
+  "g": 138,
+  "b": 243,
+  "enable": false,
+  "type": "Normal",
+  "origin": "journeymap",
+  "dimensions": [
+    "minecraft:overworld"
+  ],
+  "persistent": true,
+  "showDeviation": false,
+  "iconColor": -1,
+  "customIconColor": false
+}

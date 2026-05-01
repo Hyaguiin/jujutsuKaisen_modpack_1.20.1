@@ -1,10 +1,10 @@
-[19:25:54] [Render thread/INFO] [JMLogger] JourneyMap log initialized.
-[19:25:54] [Render thread/INFO] [JourneymapClient] initialize ENTER
-[19:25:54] [Render thread/INFO] [ClientAPI] [ClientAPI] built with JourneyMap API 1.9-SNAPSHOT
-[19:25:54] [Render thread/INFO] [PluginHelper] Initializing plugins with Client API: journeymap.client.api.impl.ClientAPI
-[19:25:54] [Render thread/INFO] [PluginHelper] Initialized IClientPlugin: net.blay09.mods.waystones.compat.JourneyMapIntegration
-[19:25:54] [Render thread/WARN] [PropertiesBase] core (Initialized) Bad configField entry during updateFrom(): optionsManagerViewed=null
-[19:25:54] [Render thread/INFO] [?] Version: JourneyMap 1.20.1-5.10.3, built with forge 1.20.1-47.2.30
+[21:04:50] [Render thread/INFO] [JMLogger] JourneyMap log initialized.
+[21:04:50] [Render thread/INFO] [JourneymapClient] initialize ENTER
+[21:04:50] [Render thread/INFO] [ClientAPI] [ClientAPI] built with JourneyMap API 1.9-SNAPSHOT
+[21:04:50] [Render thread/INFO] [PluginHelper] Initializing plugins with Client API: journeymap.client.api.impl.ClientAPI
+[21:04:50] [Render thread/INFO] [PluginHelper] Initialized IClientPlugin: net.blay09.mods.waystones.compat.JourneyMapIntegration
+[21:04:50] [Render thread/WARN] [PropertiesBase] core (Initialized) Bad configField entry during updateFrom(): optionsManagerViewed=null
+[21:04:50] [Render thread/INFO] [?] Version: JourneyMap 1.20.1-5.10.3, built with forge 1.20.1-47.2.30
 forge: 47.4.10
 Environment: os.name, os.arch, java.version, user.country, user.language=null, game language=pt_pt, locale=pt_pt
 Features: 
@@ -22,30 +22,226 @@ FullMapProperties{state=Valid, file=journeymap.fullmap.config, configVersion=5.1
 WaypointProperties{state=Valid, file=journeymap.waypoint.config, configVersion=5.10.3, autoRemoveDeathpointDistance=2, dateFormat=MM-dd-yyyy, autoRemoveDeathpoints=false, fullscreenDoubleClickToCreate=true, managerDimensionFocus=false, minDistance=4, boldLabel=false, textureSmall=true, showDeathpointlabel=true, beaconEnabled=true, createDeathpoints=true, showName=true, disableStrikeThrough=false, maxDistance=0, autoHideLabel=true, autoRemoveTempWaypoints=2, teleportCommand=/tp {name} {x} {y} {z}, showStaticBeam=true, shaderBeacon=false, timeFormat=HH:mm:ss, showDeviationLabel=false, showDistance=true, showRotatingBeam=true, fontScale=2.0, showTexture=true, managerEnabled=true}
 WebMapProperties{state=Valid, file=journeymap.webmap.config, configVersion=5.10.3, port=8080, enabled=false}
 CoreProperties{state=Valid, file=journeymap.core.config, configVersion=5.10.3, verboseColorPalette=false, maxPlayersData=32, mapSurfaceAboveCaves=true, dataCachingEnabled=true, optionsManagerViewed=null, announceMod=true, colorPassive=#bbbbbb, mapBlendWater=false, renderDistanceSurfaceMax=0, seedId=false, radarVerticalDistance=16, mapBlendGrass=true, recordCacheStats=false, hideSneakingEntities=true, revealShape=jm.minimap.shape_circle, mapBiome=true, alwaysMapSurface=false, colorVillager=#88e188, mapPlants=false, colorPet=#0077ff, radarLateralDistance=64, mapBathymetry=false, mapCrops=true, maxMobsData=32, mapPlantShadows=false, alwaysMapCaves=false, checkUpdates=true, mapBlendFoliage=true, hideSpectators=false, mappingEnabled=true, colorPlayer=#ffffff, tileHighDisplayQuality=true, cacheVillagersData=2200, logLevel=INFO, maxVillagersData=32, mapWaterBiomeColors=false, maxAnimalsData=32, mapTransparency=true, caveBlackAsClear=false, tileRenderType=1, caveIgnoreGlass=true, mapTopography=true, renderDistanceCaveMax=0, mapAntialiasing=true, colorSelf=#0000ff, cachePlayersData=2000, cacheMobsData=3000, cachePlayerData=1000, splashViewed=5.10.3, colorHostile=#ff0000, cacheAnimalsData=3100, themeName=OceanMonument, mapCaveLighting=true, renderDelay=2, glErrorChecking=false, autoMapPoll=2000}
-[19:25:54] [Render thread/INFO] [JourneymapClient] initialize EXIT, elapsed count 1 avg 185,21ms
-[19:26:02] [Render thread/INFO] [JourneymapClient] Journeymap PostInit
-[19:26:02] [Render thread/INFO] [ThemeLoader] Preloaded theme textures: 73
-[19:26:02] [Render thread/INFO] [JourneymapClient] postInitialize EXIT, elapsed count 1 avg 308,3ms
-[19:26:13] [Server thread/INFO] [ForgeConfig] Loading JourneyMap Forge Configs
-[19:26:33] [Render thread/WARN] [PropertiesBase] core (Initialized) Bad configField entry during updateFrom(): optionsManagerViewed=null
-[19:26:33] [Render thread/INFO] [WaypointStore] Loaded 0 waypoints from C:\Users\hyago\AppData\Roaming\.minecraft\versions\TerrorrrBolaaadaoooo\journeymap\data\sp\N da mais_\waypoints
-[19:26:33] [Render thread/INFO] [JourneymapClient] Mapping started in C:\Users\hyago\AppData\Roaming\.minecraft\versions\TerrorrrBolaaadaoooo\journeymap\data\sp\N da mais_\overworld. Memory: 6048MB total, 2621MB free 
-[19:26:42] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/leafcutter_ant.png
-[19:26:42] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_3.png doesn't have /entity/ in path, so can't look for /entity_icon/
-[19:26:42] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_19.png doesn't have /entity/ in path, so can't look for /entity_icon/
-[19:26:42] [Render thread/INFO] [ChatLog] JourneyMap: Press [J]
-[19:26:47] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/rat.png doesn't have /entity/ in path, so can't look for /entity_icon/
-[19:26:47] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/curesdspirit3_22.png doesn't have /entity/ in path, so can't look for /entity_icon/
-[19:26:50] [Render thread/WARN] [JMLogger] Can't get entityTexture for irons_spellbooks:textures/entity_icon/necromancer.png
-[19:27:06] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/q1.png doesn't have /entity/ in path, so can't look for /entity_icon/
-[19:27:31] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_4.png doesn't have /entity/ in path, so can't look for /entity_icon/
-[19:27:34] [Render thread/WARN] [JMLogger] shy_guy:textures/entities/scp-096.png doesn't have /entity/ in path, so can't look for /entity_icon/
-[19:27:34] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit2_4.png doesn't have /entity/ in path, so can't look for /entity_icon/
-[19:27:47] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/slash_white.png doesn't have /entity/ in path, so can't look for /entity_icon/
-[19:27:50] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/tasmanian_devil.png
-[19:27:50] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/ogami.png doesn't have /entity/ in path, so can't look for /entity_icon/
-[19:27:53] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/fly.png
-[19:28:06] [Render thread/WARN] [JMLogger] man:textures/entities/stalker.png doesn't have /entity/ in path, so can't look for /entity_icon/
-[19:28:28] [Render thread/INFO] [JourneymapClient] Mapping halted in C:\Users\hyago\AppData\Roaming\.minecraft\versions\TerrorrrBolaaadaoooo\journeymap\data\mp\offline\minecraft:overworld
-[19:28:28] [JM-task-4/WARN] [TaskBatch] TaskBatch thread interrupted: journeymap.client.task.multi.MapPlayerTask$MapPlayerTaskBatch@2d137e84
-[19:28:31] [Server thread/INFO] [ForgeConfig] Loading JourneyMap Forge Configs
+[21:04:50] [Render thread/INFO] [JourneymapClient] initialize EXIT, elapsed count 1 avg 194,79ms
+[21:04:51] [Render thread/INFO] [JourneymapClient] Journeymap PostInit
+[21:04:51] [Render thread/INFO] [ThemeLoader] Preloaded theme textures: 73
+[21:04:51] [Render thread/INFO] [JourneymapClient] postInitialize EXIT, elapsed count 1 avg 300,52ms
+[21:05:04] [Server thread/INFO] [ForgeConfig] Loading JourneyMap Forge Configs
+[21:05:21] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/blue_jay.png
+[21:05:21] [Render thread/WARN] [JMLogger] dismemberedhorrors:textures/entities/invisibletexture.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:05:21] [Render thread/WARN] [JMLogger] scary_mobs:textures/entities/corredor.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:05:21] [Render thread/WARN] [PropertiesBase] core (Initialized) Bad configField entry during updateFrom(): optionsManagerViewed=null
+[21:05:21] [Render thread/INFO] [WaypointStore] Loaded 1 waypoints from C:\Users\hyago\AppData\Roaming\.minecraft\versions\TerrorrrBolaaadaoooo\journeymap\data\sp\Bubble Pop Eletric\waypoints
+[21:05:21] [Render thread/INFO] [JourneymapClient] Mapping started in C:\Users\hyago\AppData\Roaming\.minecraft\versions\TerrorrrBolaaadaoooo\journeymap\data\sp\Bubble Pop Eletric\overworld. Memory: 6592MB total, 3443MB free 
+[21:05:21] [Render thread/INFO] [ChatLog] JourneyMap: Press [J]
+[21:05:35] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/stevensonscreen.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:05:35] [Render thread/WARN] [JMLogger] scary_mobs:textures/entities/pensantes.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:05:56] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/nanako.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:05:56] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/decrepit_skeleton.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:05:56] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_14.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:05:56] [Render thread/WARN] [JMLogger] slu:textures/entities/dark_hollow.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:06:00] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/slash_white.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:06:24] [Render thread/WARN] [JMLogger] the_man_who_black:textures/entities/blackman_better.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:06:49] [Render thread/INFO] [DeathPointHandler] KBXDss6 died at BlockPos{x=161, y=65, z=90}. Deathpoints enabled: true. Deathpoint created: true
+[21:06:53] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/triops.png
+[21:06:53] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/flying_fish_1.png
+[21:06:53] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/flying_fish_2.png
+[21:06:53] [Render thread/WARN] [JMLogger] Can't get entityTexture for irons_spellbooks:textures/entity_icon/necromancer.png
+[21:06:59] [Render thread/WARN] [JMLogger] scary_mobs:textures/entities/vigilante.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:07:02] [Render thread/WARN] [JMLogger] Can't get entityTexture for biomeswevegone:textures/entity_icon/manowar/rainbow.png
+[21:07:05] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/restlessspirit.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:07:44] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/decaying_zombie.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:08:17] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_3.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:08:33] [Render thread/WARN] [JMLogger] Can't get entityTexture for biomeswevegone:textures/entity_icon/manowar/blue.png
+[21:08:33] [Render thread/WARN] [JMLogger] Can't get entityTexture for biomeswevegone:textures/entity_icon/manowar/purple.png
+[21:08:33] [Render thread/WARN] [JMLogger] scary_mobs:textures/entities/paya.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:08:33] [Render thread/WARN] [JMLogger] wendigo_skull:textures/entities/scp-323-skull.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:08:33] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/baby_skeleton_alternative.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:08:39] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/doorknight.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:08:42] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/fly.png
+[21:08:42] [Render thread/WARN] [JMLogger] dismemberedhorrors:textures/entities/llama-planetminecraft-com-15761143.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:09:10] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/flying_fish_0.png
+[21:09:17] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/babyspider.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:09:20] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/grizzly_bear.png
+[21:09:20] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/leafcutter_ant.png
+[21:09:20] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/leafcutter_ant_queen.png
+[21:09:37] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/capuchin_monkey_3.png
+[21:09:43] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/mimiko.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:09:46] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/rat.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:09:50] [Render thread/WARN] [JMLogger] scary_mobs:textures/entities/intruso.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:10:55] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/lobster_red.png
+[21:11:20] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/cockroach.png
+[21:11:20] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/phantomcreeper.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:11:20] [Render thread/WARN] [JMLogger] scary_mobs:textures/entities/espectador.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:11:20] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/dreadhound.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:11:23] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit2_4.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:11:29] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/siameseskeletons.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:12:04] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_19.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:12:16] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/mob_vindicator.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:12:16] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/corpsefly.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:12:16] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/swarmer.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:12:23] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/skeleton_demoman.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:12:26] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/zombieclown.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:12:26] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/baby_skeleton.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:13:01] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/flutter.png
+[21:13:10] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/fallenchaosknightn.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:13:19] [Render thread/INFO] [DeathPointHandler] KBXDss6 died at BlockPos{x=-69, y=2, z=199}. Deathpoints enabled: true. Deathpoint created: true
+[21:13:23] [Render thread/WARN] [JMLogger] man:textures/entities/stalker.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:13:26] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_12.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:13:32] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/clear.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:14:07] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/cockroach.png
+[21:14:07] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/leafcutter_ant.png
+[21:14:07] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/leafcutter_ant_queen.png
+[21:14:07] [Render thread/WARN] [JMLogger] scary_mobs:textures/entities/espectador.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:14:07] [Render thread/WARN] [JMLogger] the_man_who_black:textures/entities/blackman_better.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:14:07] [Render thread/WARN] [JMLogger] scary_mobs:textures/entities/intruso.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:14:07] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/babyspider.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:14:10] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/grizzly_bear.png
+[21:14:10] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/zombielumberjack.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:14:10] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/swarmer.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:14:10] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/zombiebruiser.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:14:10] [Render thread/WARN] [JMLogger] horror_cow:textures/entities/cow.png.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:14:10] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/dreadhound.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:14:10] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/mob_vindicator.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:14:13] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_2.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:14:13] [Render thread/WARN] [JMLogger] scary_mobs:textures/entities/corredor.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:14:16] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/darkvortexan.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:14:16] [Render thread/WARN] [JMLogger] scary_mobs:textures/entities/pensantes.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:14:16] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/corpsefly.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:14:16] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/decrepit_skeleton.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:14:19] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/mimiko.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:14:26] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/baby_skeleton_alternative.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:14:32] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/flutter.png
+[21:14:35] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/siameseskeletons.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:14:35] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/zombieclown.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:14:44] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/cave_centipede.png
+[21:14:44] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_11.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:15:22] [Render thread/WARN] [JMLogger] the_starved_stalker:textures/entities/hungrejaws.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:15:22] [Render thread/WARN] [JMLogger] scary_mobs:textures/entities/vigilante.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:15:44] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/clear.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:16:03] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/slash_white.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:16:16] [Render thread/WARN] [JMLogger] man:textures/entities/stalker.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:16:19] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/restlessspirit.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:16:25] [Render thread/WARN] [JMLogger] scary_mobs:textures/entities/paya.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:16:28] [Render thread/WARN] [JMLogger] dismemberedhorrors:textures/entities/llama-planetminecraft-com-15761143.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:16:28] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/suda_manami.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:16:35] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/skeletonthrasher.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:16:41] [Render thread/WARN] [JMLogger] the_starved_stalker:textures/entities/cravinefemale.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:16:41] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/skeleton_demoman.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:17:10] [Render thread/WARN] [JMLogger] boiled_reimagined:textures/entities/the_boiled_one.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:17:22] [Render thread/WARN] [JMLogger] shy_guy:textures/entities/scp-096.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:17:22] [Render thread/WARN] [JMLogger] dismemberedhorrors:textures/entities/invisibletexture.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:17:22] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/spiritofchaos.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:17:22] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/bonescaller.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:17:25] [Render thread/WARN] [JMLogger] dismemberedhorrors:textures/entities/spooky-disembodied-head-on-planetminecraft-com.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:17:28] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/doorknight.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:17:28] [Render thread/WARN] [JMLogger] Can't get entityTexture for irons_spellbooks:textures/entity_icon/necromancer.png
+[21:17:35] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_21.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:17:35] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_14.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:17:38] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/phantomcreeper.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:18:41] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/baby_skeleton.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:18:50] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit2_5.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:19:00] [Render thread/WARN] [JMLogger] wendigo_skull:textures/entities/scp-323-skull.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:19:03] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_16.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:19:12] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_9.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:19:34] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/leafcutter_ant.png
+[21:19:34] [Render thread/WARN] [JMLogger] scary_mobs:textures/entities/corredor.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:19:34] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_21.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:19:34] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_9.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:19:34] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/babyspider.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:19:34] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/corpsefly.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:19:34] [Render thread/WARN] [JMLogger] Can't get entityTexture for irons_spellbooks:textures/entity_icon/necromancer.png
+[21:19:34] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_16.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:19:34] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/zombiebruiser.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:19:41] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/skeletonthrasher.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:19:44] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/baby_skeleton.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:19:47] [Render thread/WARN] [JMLogger] scary_mobs:textures/entities/paya.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:19:50] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/leafcutter_ant_queen.png
+[21:19:50] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/doorknight.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:19:53] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/toucan/toucan_3.png
+[21:19:53] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/toucan/toucan_2.png
+[21:19:56] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/hummingbird_1.png
+[21:19:56] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/hummingbird_2.png
+[21:19:56] [Render thread/WARN] [JMLogger] the_man_who_black:textures/entities/blackman_better.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:19:59] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/cockroach.png
+[21:19:59] [Render thread/WARN] [JMLogger] scary_mobs:textures/entities/pensantes.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:20:09] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/swarmer.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:20:09] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/siameseskeletons.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:20:09] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_4.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:20:09] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_5.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:20:09] [Render thread/WARN] [JMLogger] scary_mobs:textures/entities/intruso.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:20:09] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/darkvortexan.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:20:15] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/bonescaller.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:20:18] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/slash_white.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:20:37] [Render thread/WARN] [JMLogger] shy_guy:textures/entities/scp-096.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:21:07] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/restlessspirit.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:21:07] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/decrepit_skeleton.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:21:12] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_14.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:21:12] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/fallenchaosknightn.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:21:14] [Render thread/INFO] [DeathPointHandler] KBXDss6 died at BlockPos{x=-18, y=11, z=227}. Deathpoints enabled: true. Deathpoint created: true
+[21:21:15] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/gluttonfish.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:21:15] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/triops.png
+[21:21:15] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/flying_fish_1.png
+[21:21:21] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/kumiya_juzo.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:21:21] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/spiritofchaos.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:21:21] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/dreadhound.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:21:28] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/grizzly_bear.png
+[21:21:28] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/flying_fish_0.png
+[21:21:31] [Render thread/WARN] [JMLogger] dismemberedhorrors:textures/entities/invisibletexture.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:21:34] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/nanako.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:21:34] [Render thread/WARN] [JMLogger] scary_mobs:textures/entities/vigilante.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:21:34] [Render thread/WARN] [JMLogger] stupid_deer:textures/entities/deer-zombie.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:21:50] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/q1.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:21:56] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/decaying_zombie.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:22:28] [Render thread/WARN] [JMLogger] dismemberedhorrors:textures/entities/spooky-disembodied-head-on-planetminecraft-com.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:22:34] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/skeleton_demoman.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:23:53] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/capuchin_monkey_3.png
+[21:24:02] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/leafcutter_ant.png
+[21:24:02] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/leafcutter_ant_queen.png
+[21:24:02] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/babyspider.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:24:02] [Render thread/WARN] [JMLogger] scary_mobs:textures/entities/corredor.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:24:02] [Render thread/WARN] [JMLogger] dismemberedhorrors:textures/entities/invisibletexture.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:24:02] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/restlessspirit.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:24:05] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/grizzly_bear.png
+[21:24:05] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/capuchin_monkey_3.png
+[21:24:08] [Render thread/WARN] [JMLogger] scary_mobs:textures/entities/pensantes.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:24:11] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_21.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:24:15] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/rat.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:24:18] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_18.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:24:21] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_3.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:24:21] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_19.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:24:24] [Render thread/WARN] [JMLogger] dismemberedhorrors:textures/entities/llama-planetminecraft-com-15761143.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:24:24] [Render thread/WARN] [JMLogger] scary_mobs:textures/entities/intruso.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:24:27] [Render thread/WARN] [JMLogger] Can't get entityTexture for biomeswevegone:textures/entity_icon/manowar/rainbow.png
+[21:24:27] [Render thread/WARN] [JMLogger] Can't get entityTexture for biomeswevegone:textures/entity_icon/manowar/purple.png
+[21:24:27] [Render thread/WARN] [JMLogger] Can't get entityTexture for biomeswevegone:textures/entity_icon/manowar/magenta.png
+[21:24:27] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/flying_fish_1.png
+[21:24:27] [Render thread/WARN] [JMLogger] stupid_deer:textures/entities/bloody.deer.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:24:27] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/zombiebruiser.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:24:31] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/crow.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:24:31] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/flying_fish_2.png
+[21:24:52] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/doorknight.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:24:59] [Render thread/WARN] [JMLogger] scary_mobs:textures/entities/paya.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:25:30] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/corpsefish.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:25:58] [Render thread/INFO] [StatTimer] TileDrawStep.updateRegionTexture hit max count, 1000000
+[21:25:59] [Render thread/INFO] [StatTimer] TileDrawStep.draw(low) hit max count, 1000000
+[21:26:05] [Render thread/WARN] [JMLogger] Can't get entityTexture for irons_spellbooks:textures/entity_icon/necromancer.png
+[21:26:05] [Render thread/WARN] [JMLogger] Can't get entityTexture for cataclysm:textures/entity_icon/deepling/deepling_brute.png
+[21:26:05] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_14.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:26:08] [Render thread/WARN] [JMLogger] Can't get entityTexture for cataclysm:textures/entity_icon/deepling/deepling_1.png
+[21:26:11] [Render thread/WARN] [JMLogger] stupid_deer:textures/entities/deer.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:26:11] [Render thread/WARN] [JMLogger] the_one_who_watches:textures/entities/toww_reborn.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:26:11] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/cursedspirit3_17.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:26:56] [Render thread/WARN] [JMLogger] Can't get entityTexture for alexsmobs:textures/entity_icon/fly.png
+[21:26:56] [Render thread/WARN] [JMLogger] Can't get entityTexture for cataclysm:textures/entity_icon/deepling/lionfish.png
+[21:27:00] [Render thread/WARN] [JMLogger] the_man_who_black:textures/entities/blackman_better.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:27:00] [Render thread/WARN] [JMLogger] man_from_the_shadow:textures/entities/idle.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:27:06] [Render thread/WARN] [JMLogger] Can't get entityTexture for goatman:textures/entity_icon/goatman_texture.png
+[21:27:06] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/clear.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:27:13] [Render thread/WARN] [JMLogger] jujutsucraft:textures/entities/slash_white.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:27:38] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/dreadhound.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:27:47] [Render thread/WARN] [JMLogger] Can't get entityTexture for cataclysm:textures/entity_icon/deepling/deepling_angler.png
+[21:27:53] [Render thread/WARN] [JMLogger] born_in_chaos_v1:textures/entities/siameseskeletons.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:28:29] [Render thread/WARN] [JMLogger] anatashesha:textures/entities/invisible_texture.png doesn't have /entity/ in path, so can't look for /entity_icon/
+[21:29:50] [Render thread/INFO] [JourneymapClient] Mapping halted in C:\Users\hyago\AppData\Roaming\.minecraft\versions\TerrorrrBolaaadaoooo\journeymap\data\mp\offline\minecraft:overworld
+[21:30:32] [Server thread/INFO] [ForgeConfig] Loading JourneyMap Forge Configs

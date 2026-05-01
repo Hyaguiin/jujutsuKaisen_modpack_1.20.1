@@ -1,0 +1,23 @@
+{
+  "id": "ARENA_-586-65-204",
+  "name": "ARENA",
+  "groupName": "Waypoints",
+  "icon": "journeymap:ui/img/waypoint-icon.png",
+  "colorizedIcon": "fake:color--6184192-waypoint-icon.png",
+  "x": -586,
+  "y": 65,
+  "z": -204,
+  "r": 161,
+  "g": 163,
+  "b": 0,
+  "enable": true,
+  "type": "Normal",
+  "origin": "journeymap",
+  "dimensions": [
+    "minecraft:overworld"
+  ],
+  "persistent": true,
+  "showDeviation": false,
+  "iconColor": -1,
+  "customIconColor": false
+}
