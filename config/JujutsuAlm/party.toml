@@ -1,0 +1,10 @@
+
+#Party System Configuration
+[party]
+	#Maximum number of members in a party (including the leader)
+	#Range: 2 ~ 20
+	max_party_size = 3
+	#If true, party members cannot damage each other directly.
+	#Note: Summons will ALWAYS ignore party members regardless of this setting.
+	friendly_fire_disabled = true
+

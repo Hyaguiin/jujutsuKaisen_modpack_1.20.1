@@ -1,0 +1,24 @@
+{
+	version: 1
+	uuid: "c18a8798d9d811eca3c5f02f74958c02"
+	name: "KBXDss6#c18a8798"
+	lock: false
+	rewards_blocked: false
+	task_progress: {
+		1BA8CAD91ACE72FC: 1L
+	}
+	started: {
+		2973E8F9056911A4: 1777592678031L
+		0000000000000001: 1777592678031L
+		5BBCDABA9FD9D290: 1777592678031L
+		1BA8CAD91ACE72FC: 1777592678031L
+	}
+	completed: {
+		5BBCDABA9FD9D290: 1777592678034L
+		1BA8CAD91ACE72FC: 1777592678034L
+	}
+	repeatable: { }
+	completion_count: { }
+	claimed_rewards: { }
+	player_data: { }
+}

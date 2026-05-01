@@ -1,0 +1,17 @@
+{
+	id: "56f9c636-27ba-4456-be3d-31dbb01ab63a"
+	type: "player"
+	player_name: "Joot06"
+	ranks: {
+		56f9c636-27ba-4456-be3d-31dbb01ab63a: "owner"
+	}
+	properties: {
+		"ftbteams:display_name": "Joot06"
+		"ftbteams:description": ""
+		"ftbteams:color": "#FF5F59"
+		"ftbteams:free_to_join": 0b
+		"ftbteams:max_msg_history_size": 1000
+	}
+	message_history: [ ]
+	extra: { }
+}

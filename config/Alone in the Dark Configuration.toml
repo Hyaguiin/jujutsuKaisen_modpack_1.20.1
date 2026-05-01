@@ -1,0 +1,9 @@
+
+[Spawnrates]
+	"Chance (1 in X) of Shrieking Silhouette's spawn attempt to be successful" = 9.0
+	"Chance (1 in X) of Pale Face's spawn attempt to be successful" = 9.0
+	"Can nighttime event happen?" = true
+	"Can distorted cave noises randomly play?" = true
+	"Can messages randomly appear on the screen?" = true
+	"Can creepy music randomly play?" = true
+
